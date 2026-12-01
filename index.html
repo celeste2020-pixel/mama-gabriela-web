@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Mamá Gabriela: El Caldo y el Combinado con Alma de Casa">
+  <title>Mamá Gabriela | Caldos y Criollos</title>
+  <!-- Carga rápida de Bootstrap y Fuentes -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-mg">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Mamá <span>Gabriela</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-3">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="productos.html">Carta Criolla</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+            <li class="nav-item"><a class="btn btn-dorado btn-sm pulso" href="productos.html">Pedir ahora</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Banner Luminoso -->
+    <section class="hero">
+      <div class="container contenido">
+        <span class="badge rounded-pill px-3 py-2 mb-3" style="background:#f2ece1; color:#c59b27; border:1px solid #c59b27;">
+          Tradición de Puesto de Mercado · Hecho con amor
+        </span>
+        <h1>El verdadero <em>Caldo de Gallina</em> y los combinados de siempre</h1>
+        <p class="lead my-4">Honramos la sazón de Mamá Gabriela: Caldos sustanciosos a fuego lento y los clásicos Combinados de chanfainita, tallarín rojo, cau cau y ceviche.</p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="productos.html" class="btn btn-dorado pulso">Explorar carta</a>
+          <a href="nosotros.html" class="btn btn-outline-elegante">Nuestra historia</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Carrusel -->
+    <section class="seccion-arena">
+      <div class="container">
+        <div class="titulo-seccion">
+          <h2>Nuestras Especialidades</h2>
+          <p class="text-muted">El sabor casero de un puesto de mercado elevada a una experiencia Cálida. </p>
+        </div>
+        <div id="carruselCriollo" class="carousel slide carousel-mg mx-auto" style="max-width: 880px;" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="0" class="active" aria-label="Diapositiva 1"></button>
+            <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="1" aria-label="Diapositiva 2"></button>
+            <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="2" aria-label="Diapositiva 3"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="img/producto1.jpg" class="d-block w-100" alt="Caldo de gallina">
+              <div class="carousel-caption bg-dark bg-opacity-75 rounded-3 p-3">
+                <h3 class="text-white h4">Caldo de Gallina Especial</h3>
+                <p class="mb-0 small">Presa grande, fideos, papa amarilla, huevo, cebollita china y canchita serrana.</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="img/producto2.jpg" class="d-block w-100" alt="Combinado triple">
+              <div class="carousel-caption bg-dark bg-opacity-75 rounded-3 p-3">
+                <h3 class="text-white h4">Combinado Triple (3 Colores)</h3>
+                <p class="mb-0 small">Chanfainita con hierbabuena, tallarín rojo y ceviche fresco del día.</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="img/producto3.jpg" class="d-block w-100" alt="Cau cau con chanfainita">
+              <div class="carousel-caption bg-dark bg-opacity-75 rounded-3 p-3">
+                <h3 class="text-white h4">Dúo Criollo: Cau Cau + tallarín</h3>
+                <p class="mb-0 small">Mondonguito tierno acompañado de nuestro Tallarín Rojo.</p>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carruselCriollo" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carruselCriollo" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+   <!-- ============ BENEFICIOS ============ -->
+    <section class="seccion-arena" id="beneficios">
+      <div class="container">
+        <div class="titulo-seccion reveal">
+          <h2>¿Por qué elegirnos?</h2>
+        </div>
+        <div class="row g-4 text-center">
+          <article class="col-md-6 col-lg-3 beneficio reveal">
+            <div class="icono-caja"><i class="bi bi-fire"></i></div>
+            <h3 class="h5">Caldo de 6 horas</h3>
+            <p>Hervido a fuego lento con gallina de corral, kion y hierbas frescas.</p>
+          </article>
+          <article class="col-md-6 col-lg-3 beneficio reveal">
+            <div class="icono-caja"><i class="bi-stars"></i></div>
+            <h3 class="h5">Combinados a medida</h3>
+            <p>Arma tu dúo o trío con chanfainita, tallarín rojo, cau cau y ceviche.</p>
+          </article>
+          <article class="col-md-6 col-lg-3 beneficio reveal">
+            <div class="icono-caja"><i class="bi bi-basket2-fill"></i></div>
+            <h3 class="h5">Insumos frescos</h3>
+            <p>Seleccionamos papas amarillas, ajíes y hierbabuena fresca cada mañana.</p>
+          </article>
+          <article class="col-md-6 col-lg-3 beneficio reveal">
+            <div class="icono-caja"><i class="bi bi-heart-fill"></i></div>
+            <h3 class="h5">Receta Original</h3>
+            <p>El legado culinario de Mamá Gabriela servido con generosidad y cariño.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- Platos Destacados -->
+    <section>
+      <div class="container">
+        <div class="titulo-seccion">
+          <h2>Favoritos de la Casa</h2>
+          <p class="text-muted">Preparados cada mañana con insumos frescos de mercado.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <article class="card card-mg">
+              <div class="img-wrap">
+                <span class="badge-dorado">Plato Estrella</span>
+                <img src="img/producto1.jpg" class="card-img-top" alt="Caldo de gallina">
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h3 class="h4">Caldo de Gallina de la Abuela</h3>
+                <p class="text-muted small">Gallina de chacra cocida por horas, fideo grueso, papa amarilla y su toque de kion.</p>
+                <div class="mt-auto d-flex justify-content-between align-items-center pt-2">
+                  <span class="precio">S/ 16.00</span>
+                  <a href="productos.html" class="btn btn-sm btn-dorado">Ver carta</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="card card-mg">
+              <div class="img-wrap">
+                <span class="badge-dorado">Más Pedido</span>
+                <img src="img/producto2.jpg" class="card-img-top" alt="Combinado triple">
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h3 class="h4">Combinado Triple Criollo</h3>
+                <p class="text-muted small">Chanfainita con papa picada, tallarín rojo aderezado y ceviche de pescado fresco.</p>
+                <div class="mt-auto d-flex justify-content-between align-items-center pt-2">
+                  <span class="precio">S/ 15.00</span>
+                  <a href="productos.html" class="btn btn-sm btn-dorado">Ver carta</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="card card-mg">
+              <div class="img-wrap">
+                <span class="badge-dorado">Clásico</span>
+                <img src="img/producto3.jpg" class="card-img-top" alt="Cau cau con chanfainita">
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h3 class="h4">Cau Cau + Chanfainita</h3>
+                <p class="text-muted small">Dos guisos tradicionales en un solo plato con arroz graneado y sarza criolla.</p>
+                <div class="mt-auto d-flex justify-content-between align-items-center pt-2">
+                  <span class="precio">S/ 14.00</span>
+                  <a href="productos.html" class="btn btn-sm btn-dorado">Ver carta</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lista Ordenada -->
+    <section class="seccion-arena">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <img src="img/nosotros.jpg" alt="Cocina tradicional" class="img-fluid img-marco">
+          </div>
+          <div class="col-lg-6">
+            <h2>El secreto de Mamá Gabriela</h2>
+            <p class="text-muted">Cada plato lleva el cuidado y la dedicación de nuestra cocina:</p>
+            <ol class="mt-3">
+              <li class="mb-2">Seleccionamos gallina fresca y kion machacado desde las 4:00 a. m.</li>
+              <li class="mb-2">Hervimos a fuego lento para extraer todo el sustento natural.</li>
+              <li class="mb-2">Agregamos papa amarilla y fideos al momento para que estén al punto.</li>
+              <li class="mb-2">Servimos bien caliente con limón, rocoto molido y cebollita china.</li>
+            </ol>
+              <div class="alert alert-ta mt-4" role="alert">
+              <strong>Tip:</strong> Ideal para compartir al centro de la mesa con porciones extra de cebollita china, kion y cancha serrana.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-5">
+          <h5>Mamá Gabriela</h5>
+          <p class="small">Comida criolla peruana y caldo de gallina con tradición familiar. De nuestro puesto de mercado a tu mesa.</p>
+          <div class="redes">
+            <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <h5>Navegación</h5>
+          <ul class="list-unstyled small">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="productos.html">Carta Criolla</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5>Contacto</h5>
+          <ul class="list-unstyled small">
+            <li><i class="bi bi-geo-alt"></i> Av. Los Defensores del Morro 185, Chorrillos</li>
+            <li><i class="bi bi-telephone"></i> (01) 489-2310 · WhatsApp: 987 654 321</li>
+            <li><i class="bi bi-envelope"></i> cocina@mamagabriela.pe</li>
+          </ul>
+        </div>
+      </div>
+      <div class="text-center border-top border-secondary pt-3 mt-3 small">
+        © 2026 Mamá Gabriela · Todos los derechos reservados.
+      </div>
+    </div>
+  </footer>
+
+    <button id="btnArriba" aria-label="Volver arriba"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
